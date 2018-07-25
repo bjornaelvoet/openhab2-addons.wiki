@@ -8,4 +8,8 @@ Information used to get personalised home automations system running:
 * [Eclipse SmartHome bindings](https://github.com/eclipse/smarthome/tree/master/extensions/binding): Source code from various SmartHome bindings (openHAB is build on top of the Eclipse SmartHome framework).
 * [Setup development environment for openHAB bindings](https://docs.openhab.org/developers/development/bindings.html): Setup of eclipse for developing SmartHome/openHAB bindings.
 * [Implement SmartHome bindings](https://www.eclipse.org/smarthome/documentation/development/bindings/how-to.html): Example source code/skeleton code for developing your own binding.
+* [Persistence tutorial](http://smarthomeblog.net/openhab-persistence-tutorial/): Excellent tutorial on storing your home automation sensors/actuators values into database (influxdb) and visualising (Grafana).
+* [Basic UI graph visualisation](https://community.openhab.org/t/influxdb-grafana-persistence-and-graphing/13761#starting-point): Tutorial on persistence/Grafana and explaining how to get images link from Grafana to openHAB basic UI.
+
+
 
