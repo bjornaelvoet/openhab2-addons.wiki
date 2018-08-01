@@ -11,5 +11,6 @@ Information used to get personalised home automations system running:
 * [Persistence tutorial](http://smarthomeblog.net/openhab-persistence-tutorial/): Excellent tutorial on storing your home automation sensors/actuators values into database (influxdb) and visualising (Grafana).
 * [Basic UI graph visualisation](https://community.openhab.org/t/influxdb-grafana-persistence-and-graphing/13761#starting-point): Tutorial on persistence/Grafana and explaining how to get images link from Grafana to openHAB basic UI.
 
+It is also possible to use modbus add-on and configure the Dantherm HCV5 with this plugin. See [modbus with HVAC plugin](https://community.openhab.org/t/modbus-with-hvac-pluggit/28862) .
 
 
